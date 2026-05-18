@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Header from "@/components/ui/layout/Header";
-import Footer from "@/components/ui/layout/Footer";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
   title: "Pharmacy Council of India",
+  description: "PCI Registration Portal",
 };
 
 export default function RootLayout({
@@ -14,9 +15,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>
+      <body className="flex flex-col min-h-screen bg-gray-50">
         <Header />
-        <main style={{ minHeight: "100vh" }} className="  bg-gray-50">
+        <main className="flex-1">
           {children}
         </main>
         <Footer />
